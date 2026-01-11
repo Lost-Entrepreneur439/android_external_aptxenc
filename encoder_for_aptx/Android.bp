@@ -1,0 +1,13 @@
+cc_library_shared {
+    name: "libaptX_encoder",
+    system_ext_specific: true,
+    host_supported: true,
+    export_include_dirs: ["include"],
+    srcs: [
+        "src/aptXbtenc.c",
+        "src/ProcessSubband.c",
+        "src/QmfConv.c",
+        "src/QuantiseDifference.c",
+    ],
+    cflags: ["-O2", "-Werror", "-Wall", "-Wextra"],
+}
